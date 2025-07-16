@@ -18,7 +18,7 @@ Folge diesen Seiten Schritt für Schritt, um das Framework optimal zu nutzen.
 *   ### [**2. Der Kern-Workflow in 3 Schritten**](2.-Der-Kern-Workflow-in-3-Schritten)
     *   *Das Herzstück der API: Pakete definieren, senden und mit Listenern empfangen.*
 
-*   ### [**3. Praxisbeispiel: Server-Broadcast**](3.-Praxisbeispiel:-Server-Broadcast)
+*   ### [**3. Praxisbeispiel: Server-Broadcast**](3.-Praxisbeispiel-‐-Server‐Broadcast)
     *   *Ein vollständiges, praktisches Beispiel, das alle Konzepte in Aktion zeigt.*
 
 *   ### [**4. Wichtige Regeln & Best Practices**](4.-Wichtige-Regeln-&-Best-Practices)
