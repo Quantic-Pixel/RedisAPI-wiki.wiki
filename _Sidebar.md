@@ -13,7 +13,3 @@
 ##### PRAXIS
 *   [**🧩 3. Praxisbeispiel**](3.-Praxisbeispiel-‐-Server‐Broadcast)
 *   [**💡 4. Wichtige Regeln**](4.-Wichtige-Regeln-&-Best-Practices)
-
----
-
-*   [**💻 Zurück zum Repository**](../)
