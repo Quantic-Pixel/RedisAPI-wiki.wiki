@@ -8,7 +8,7 @@
 
 ##### GRUNDLAGEN
 *   [**🔌 1. Installation & Setup**](1.-Installation-&-Setup)
-*   [**🔄 2. Der Kern-Workflow**](2.-Der-Kern-Workflow-in-3-Schritten)
+*   [**🔄 2. Der Kern-Workflow**](2.-Der-Kern--‐Workflow-in-3-Schritten)
 
 ##### PRAXIS
 *   [**🧩 3. Praxisbeispiel**](3.-Praxisbeispiel-‐-Server‐Broadcast)
